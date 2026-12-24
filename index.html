@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, My Prettiest Wife Izaaa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="festive-bg" aria-hidden="true">
+    <div class="lights-bar"></div>
+    <div id="snow-layer" class="snow-layer"></div>
+  </div>
+
+  <div id="burst-layer" class="burst-layer" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <!-- 1. INTRO / WELCOME SCREEN -->
+    <section id="screen-intro" class="screen is-active" aria-label="Welcome letter">
+      <article class="card letter-card">
+        <p class="eyebrow">Holiday Sanctuary</p>
+        <h1 class="hero-title">Merry Christmas, My Prettiest Wife Izaaa!</h1>
+
+        <div class="letter-body">
+          <p>
+            Hey my prettiest girl, my Izaaa… Welcome to your little Christmas corner made just by me.
+            Before you even click a single button, I just want to pause for a second and say thank
+            you—from the absolute bottom of my heart—for surviving me, tolerating me, and still
+            choosing to love me every single day! You know every single side of me—the weird side,
+            the freaky side, the crazy and slightly unhinged side, the moments when I think I’m not
+            good enough or feel ugly, and even those silly, unfiltered perverted moments when I act
+            like a total goofball—and yet, you never run away. Instead, you just laugh with me, tease
+            me back, and love me even harder.
+          </p>
+          <p>
+            Thank you for being my biggest supporter and my safe place, even from thousands of miles
+            away. Every time I feel low or exhausted, your voice messages instantly fix my mood, and
+            every random snap you send is literally the highlight of my day! I know I mess up
+            sometimes and accidentally make you upset or overthink things, and I’m truly sorry for
+            every single moment I wasn’t my best for you. At the same time, thank you for all the
+            late-night laughs, the chaotic conversations, the inside jokes, and the pure joy we share.
+            You are my motivation, my favorite person, and the sweetest blessing I could ever ask
+            for. I love you more than words, code, or any website could ever hold!
+          </p>
+          <p class="merry-line">Merry Christmas, My Love! 🎄🎁</p>
+        </div>
+
+        <div class="actions-center">
+          <button id="boy-head-cta" type="button" class="boy-head-btn" aria-label="touch me Baby">
+            <span class="boy-head-icon" aria-hidden="true">
+              <svg viewBox="0 0 96 96">
+                <circle cx="48" cy="54" r="30" fill="#f5d5c1" />
+                <path d="M20 48 C22 22, 74 20, 76 48 C68 38, 28 38, 20 48 Z" fill="#4b2e26" />
+                <path d="M24 34 L54 12 L76 32 Z" fill="#b9292f" />
+                <circle cx="76" cy="32" r="7" fill="#fffaf5" />
+                <circle cx="37" cy="55" r="3.4" fill="#3a231d" />
+                <path d="M54 55 Q59 50 64 55" stroke="#3a231d" stroke-width="3.2" fill="none" stroke-linecap="round" />
+                <ellipse id="intro-boy-mouth" cx="48" cy="67" rx="7" ry="5" fill="#9c2c38" />
+              </svg>
+            </span>
+            <span class="speech-bubble">touch me Baby🫦</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 2. PROPOSAL SCREEN -->
+    <section id="screen-proposal" class="screen" aria-label="Proposal screen">
+      <div class="card proposal-card">
+        <div class="cat-mascot" aria-hidden="true">🐱🎄</div>
+        <h2 id="proposal-question" class="proposal-title">Will you marry me Izaaa?</h2>
+        <p id="proposal-reaction" class="proposal-reaction">Be honest… I already know the answer.</p>
+
+        <div class="proposal-actions">
+          <button id="yes-btn" type="button" class="btn-yes">YES</button>
+          <button id="no-btn" type="button" class="btn-no">NO</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CELEBRATION & THREE GIFTS HUB -->
+    <section id="screen-hub" class="screen" aria-label="Three gifts hub">
+      <div class="section-header">
+        <p class="script-owner">daddy’s izaa</p>
+        <div class="cat-mascot" aria-hidden="true">😻💗</div>
+        <h2 class="hub-title">Aw My izaa I know you would say yes!! mhew now Open your gifts</h2>
+      </div>
+
+      <div class="gifts-row">
+        <button id="gift-box-1" type="button" class="gift-tile is-glowing" data-gift="1">
+          <span class="ribbon-v" aria-hidden="true"></span>
+          <span class="ribbon-h" aria-hidden="true"></span>
+          <span class="gift-tag" id="tag-1">Start here</span>
+          <span class="gift-name">GIFT 1</span>
+          <span class="gift-sub">Vinyl + Prince’s voice note</span>
+        </button>
+
+        <button id="gift-box-2" type="button" class="gift-tile" data-gift="2">
+          <span class="ribbon-v" aria-hidden="true"></span>
+          <span class="ribbon-h" aria-hidden="true"></span>
+          <span class="gift-tag" id="tag-2">Locked</span>
+          <span class="gift-name">GIFT 2</span>
+          <span class="gift-sub">2 photos + 10 3D dream houses</span>
+        </button>
+
+        <button id="gift-box-3" type="button" class="gift-tile" data-gift="3">
+          <span class="ribbon-v" aria-hidden="true"></span>
+          <span class="ribbon-h" aria-hidden="true"></span>
+          <span class="gift-tag" id="tag-3">Playful</span>
+          <span class="gift-name">GIFT 3</span>
+          <span class="gift-sub">Kiss check + 4 photos &amp; letter</span>
+        </button>
+      </div>
+
+      <div class="actions-center">
+        <button type="button" class="btn-back" data-go="intro">Back to Welcome</button>
+      </div>
+    </section>
+
+    <!-- QUESTION GATE MODAL -->
+    <div id="gate-overlay" class="gate-overlay" role="dialog" aria-modal="true" aria-labelledby="gate-question">
+      <div class="card gate-card">
+        <button id="gate-close" type="button" class="gate-close" aria-label="Close">✕</button>
+        <p class="eyebrow">Secret Check</p>
+        <h3 id="gate-question" class="gate-title"></h3>
+
+        <form id="gate-form" class="gate-form">
+          <input
+            id="gate-input"
+            type="text"
+            class="gate-input"
+            placeholder="Type your answer…"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+        <p id="gate-error" class="gate-error" role="status"></p>
+      </div>
+    </div>
+
+    <!-- KISS DARE VERIFICATION MODAL (GIFT 3) -->
+    <div id="kiss-gate-overlay" class="gate-overlay" role="dialog" aria-modal="true">
+      <div class="card gate-card">
+        <button id="kiss-gate-close" type="button" class="gate-close" aria-label="Close">✕</button>
+        <p class="eyebrow">Final Dare</p>
+        <h3 class="gate-title">
+          Mhm if my wife wanna open this Box, mhm mhm send daddy a cute kiss
+        </h3>
+
+        <div class="dare-actions">
+          <button id="mic-kiss-btn" type="button" class="btn-submit">
+            Mic Kiss Sound Check
+          </button>
+          <button id="cam-kiss-btn" type="button" class="btn-secondary">
+            Camera Kiss Check
+          </button>
+          <button id="manual-kiss-btn" type="button" class="btn-link">
+            I already kissed you (unlock)
+          </button>
+        </div>
+
+        <video id="kiss-video" class="kiss-video" autoplay playsinline muted></video>
+        <div class="meter-wrap">
+          <div id="mic-meter" class="mic-meter"></div>
+        </div>
+        <p id="kiss-status" class="gate-error" role="status"></p>
+      </div>
+    </div>
+
+    <!-- 4. GIFT 1: VINYL PLAYER + PRINCE.MP3 SPECIAL PLAYER -->
+    <section id="screen-gift-1" class="screen" aria-label="Gift 1 Music">
+      <div class="section-header">
+        <p class="eyebrow">Gift 1 · Unlocked</p>
+        <h2 class="hub-title">Your song &amp; my voice for you</h2>
+        <p id="note-gift-1" class="answer-pill"></p>
+      </div>
+
+      <div class="card dual-audio-grid">
+        <div class="audio-panel">
+          <div id="vinyl-disc" class="vinyl-disc" aria-hidden="true">
+            <div class="vinyl-label">IZAAA</div>
+          </div>
+          <h3 class="panel-title">Her Favourite Song (izaa-song.mp3)</h3>
+          <audio id="song-audio" src="izaa-song.mp3" preload="metadata"></audio>
+          <div class="transport">
+            <button id="song-toggle" type="button" class="btn-submit">Play Song</button>
+            <span id="song-time" class="time-text">0:00 / 0:00</span>
+          </div>
+          <input id="song-seek" type="range" min="0" max="100" value="0" step="0.1" />
+          <p id="song-status" class="status-msg"></p>
+        </div>
+
+        <div class="audio-panel special-panel">
+          <div class="voice-badge" aria-hidden="true">🎙️</div>
+          <h3 class="panel-title">Something Special From Me (prince.mp3)</h3>
+          <p class="panel-sub">Press play when you want to hear my real voice.</p>
+          <audio id="prince-audio" src="prince.mp3" preload="metadata"></audio>
+          <div class="transport">
+            <button id="prince-toggle" type="button" class="btn-submit">Play prince.mp3</button>
+            <span id="prince-time" class="time-text">0:00 / 0:00</span>
+          </div>
+          <input id="prince-seek" type="range" min="0" max="100" value="0" step="0.1" />
+          <p id="prince-status" class="status-msg"></p>
+        </div>
+      </div>
+
+      <div class="actions-center">
+        <button type="button" class="btn-back" data-back-gift="1">BACK</button>
+      </div>
+    </section>
+
+    <!-- 5. GIFT 2: 2 PHOTOS OF IZAAA + 10 3D DREAM HOUSES TOUR -->
+    <section id="screen-gift-2" class="screen" aria-label="Gift 2 Dream Houses">
+      <div class="section-header">
+        <p class="eyebrow">Gift 2 · Unlocked</p>
+        <h2 class="hub-title">Our 2 frames &amp; 10 dream houses (no neighbors)</h2>
+        <p id="note-gift-2" class="answer-pill"></p>
+      </div>
+
+      <div class="two-photo-grid">
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img
+              src="izaa-1.jpg"
+              alt="Izaaa photo 1"
+              onerror="handleMediaFallback(this, 'izaa-1.jpg')"
+            />
+          </div>
+          <figcaption>
+            <span class="tag">Frame 01</span>
+            <p>Even across miles, your smile is the warmest light in my entire day.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img
+              src="izaa-2.jpg"
+              alt="Izaaa photo 2"
+              onerror="handleMediaFallback(this, 'izaa-2.jpg')"
+            />
+          </div>
+          <figcaption>
+            <span class="tag">Frame 02</span>
+            <p>Every snap you send turns a normal second into my favorite memory.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="card stage-3d-card">
+        <div class="stage-3d-header">
+          <div>
+            <span class="tag">Interactive 3D Tour</span>
+            <h3 id="house-title" class="panel-title">House 1 — Whispering Pines Cabin</h3>
+          </div>
+          <div class="house-controls">
+            <button id="prev-house" type="button" class="btn-secondary">← Prev</button>
+            <span id="house-counter" class="time-text">1 / 10</span>
+            <button id="next-house" type="button" class="btn-secondary">Next →</button>
+          </div>
+        </div>
+
+        <div id="scene-3d" class="scene-3d" aria-label="Rotatable 3D wooden house">
+          <div id="cube-3d" class="cube-3d">
+            <div class="face front">
+              <img
+                id="house-img"
+                src="house-3d-1.jpg"
+                alt="3D wooden house design"
+                onerror="handleMediaFallback(this, 'house-3d-1.jpg')"
+              />
+            </div>
+            <div class="face back"><span>No Neighbors · Just Us</span></div>
+            <div class="face right"><span>Lawn &amp; Garden</span></div>
+            <div class="face left"><span>Wooden Sanctuary</span></div>
+          </div>
+        </div>
+
+        <div id="hotspot-caption" class="hotspot-caption">
+          Hover or tap a spot below to tour our future together.
+        </div>
+
+        <div class="hotspot-row">
+          <button type="button" class="hotspot-btn" data-spot="porch">Front Porch</button>
+          <button type="button" class="hotspot-btn" data-spot="garden">Garden Lawn</button>
+          <button type="button" class="hotspot-btn" data-spot="deck">Stargazing Deck</button>
+          <button type="button" class="hotspot-btn" data-spot="kitchen">Cozy Kitchen</button>
+        </div>
+
+        <p id="house-story" class="house-story"></p>
+
+        <div id="house-thumbs" class="house-thumbs"></div>
+      </div>
+
+      <div class="actions-center">
+        <button type="button" class="btn-back" data-back-gift="2">BACK</button>
+      </div>
+    </section>
+
+    <!-- 6. GIFT 3: 4 PHOTOS + HEART-TOUCHING LETTER + SNAPCHAT BURST -->
+    <section id="screen-gift-3" class="screen" aria-label="Gift 3 Final Surprise">
+      <div class="section-header">
+        <p class="eyebrow">Gift 3 · Unlocked With A Kiss</p>
+        <h2 class="hub-title">For my prettiest wife, Izaaa</h2>
+      </div>
+
+      <div class="four-photo-grid">
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img src="izaa-3.jpg" alt="Izaaa photo 3" onerror="handleMediaFallback(this, 'izaa-3.jpg')" />
+          </div>
+          <figcaption>
+            <span class="tag">Radiance</span>
+            <p>Your beauty isn’t just how you look—it’s how effortlessly you brighten my world.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img src="izaa-4.jpg" alt="Izaaa photo 4" onerror="handleMediaFallback(this, 'izaa-4.jpg')" />
+          </div>
+          <figcaption>
+            <span class="tag">Voice &amp; Soul</span>
+            <p>Your voice notes feel like home; one word from you calms every storm in my head.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img src="izaa-5.jpg" alt="Izaaa photo 5" onerror="handleMediaFallback(this, 'izaa-5.jpg')" />
+          </div>
+          <figcaption>
+            <span class="tag">Loyalty</span>
+            <p>Thank you for staying, teasing, forgiving, and loving me even at my weirdest.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card media-card">
+          <div class="media-frame">
+            <img src="izaa-6.jpg" alt="Izaaa photo 6" onerror="handleMediaFallback(this, 'izaa-6.jpg')" />
+          </div>
+          <figcaption>
+            <span class="tag">Forever</span>
+            <p>I’d choose you in every timeline, every season, and every Christmas ahead.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <article class="card final-letter">
+        <p>
+          Izaaa, you are genuinely one of the rarest souls I’ve ever known. Your eyes, your laugh,
+          your kindness, your patience, the way you motivate me when I’m exhausted, and the way you
+          make me feel seen—every single part of you is a masterpiece. I’m so proud to call you my
+          wife.
+        </p>
+        <p>
+          Merry Christmas to you and your entire family. May your home be filled with peace,
+          laughter, health, and warmth—and until I can hold you for real, I’ll keep counting down
+          every second until we’re together.
+        </p>
+
+        <div class="actions-center">
+          <button id="snap-finale-btn" type="button" class="snap-finale-btn">
+            <span id="finale-boy-head" class="boy-head-icon" aria-hidden="true">
+              <svg viewBox="0 0 96 96">
+                <circle cx="48" cy="54" r="30" fill="#f5d5c1" />
+                <path d="M20 48 C22 22, 74 20, 76 48 C68 38, 28 38, 20 48 Z" fill="#4b2e26" />
+                <path d="M24 34 L54 12 L76 32 Z" fill="#b9292f" />
+                <circle cx="76" cy="32" r="7" fill="#fffaf5" />
+                <circle cx="37" cy="55" r="3.4" fill="#3a231d" />
+                <circle cx="59" cy="55" r="3.4" fill="#3a231d" />
+                <ellipse id="finale-boy-mouth" cx="48" cy="67" rx="7.5" ry="5.5" fill="#9c2c38" />
+              </svg>
+            </span>
+            <span>come to daddy My izaa</span>
+          </button>
+        </div>
+      </article>
+
+      <div class="actions-center">
+        <button type="button" class="btn-back" data-back-gift="3">BACK</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
